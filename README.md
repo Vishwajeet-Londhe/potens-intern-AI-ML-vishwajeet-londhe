@@ -2,6 +2,9 @@
 
 Potens RAG Policy Hub is a document question-answering app built with FastAPI, Streamlit, Gemini, and ChromaDB. It ingests PDF policy documents, answers questions with citations, and can compare documents for contradictions.
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9eee0ba5-8bfc-492e-b77d-6dfb3759693b" />
+
+
 ## Features
 
 - Ask policy questions with citations
