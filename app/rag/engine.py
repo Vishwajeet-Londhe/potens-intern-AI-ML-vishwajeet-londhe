@@ -28,7 +28,7 @@ class RAGEngine:
     def __init__(
         self, 
         db_path: str = "data/chroma_db", 
-        model_name: str = "gemini-1.5-flash",
+        model_name: str = "gemini-2.5-flash",
         confidence_threshold: float = 0.70
     ):
         self.db = VectorStoreManager(db_path=db_path)

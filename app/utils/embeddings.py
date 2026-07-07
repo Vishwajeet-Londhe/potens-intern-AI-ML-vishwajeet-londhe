@@ -7,7 +7,7 @@ from typing import List, Union
 load_dotenv()
 
 class GeminiEmbeddings:
-    def __init__(self, model_name: str = "models/text-embedding-004"):
+    def __init__(self, model_name: str = "models/gemini-embedding-001"):
         self.model_name = model_name
         api_key = os.getenv("GEMINI_API_KEY")
         if not api_key:

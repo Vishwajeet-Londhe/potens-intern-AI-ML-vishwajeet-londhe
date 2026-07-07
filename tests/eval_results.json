@@ -1,0 +1,150 @@
+{
+  "metrics": {
+    "recall_at_1": 0.9,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 0.95
+  },
+  "details": [
+    {
+      "id": 1,
+      "query": "What are the standard in-office working hours?",
+      "expected": "Employee Handbook.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.6995,
+      "retrieved_ranks": [
+        "Employee Handbook.pdf (P2) [score: 0.700]",
+        "Employee Handbook.pdf (P2) [score: 0.671]",
+        "Remote Work.pdf (P2) [score: 0.669]",
+        "Employee Handbook.pdf (P3) [score: 0.667]",
+        "Remote Work.pdf (P1) [score: 0.657]"
+      ]
+    },
+    {
+      "id": 2,
+      "query": "How many characters must a password contain according to the security policy?",
+      "expected": "Information Security Policy.pdf (P1)",
+      "rank_found": 1,
+      "score": 0.7439,
+      "retrieved_ranks": [
+        "Information Security Policy.pdf (P1) [score: 0.744]",
+        "Information Security Policy.pdf (P3) [score: 0.665]",
+        "Information Security Policy.pdf (P2) [score: 0.665]",
+        "Information Security Policy.pdf (P2) [score: 0.663]",
+        "Information Security Policy.pdf (P1) [score: 0.644]"
+      ]
+    },
+    {
+      "id": 3,
+      "query": "How many days of casual leave do employees get in a year?",
+      "expected": "Leave Policy.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.7349,
+      "retrieved_ranks": [
+        "Leave Policy.pdf (P2) [score: 0.735]",
+        "Leave Policy.pdf (P1) [score: 0.696]",
+        "Leave Policy.pdf (P1) [score: 0.691]",
+        "Employee Handbook.pdf (P2) [score: 0.679]",
+        "Leave Policy.pdf (P2) [score: 0.664]"
+      ]
+    },
+    {
+      "id": 4,
+      "query": "What happens if an employee arrives late to work more than 3 times in a month?",
+      "expected": "Employee Handbook.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.6472,
+      "retrieved_ranks": [
+        "Employee Handbook.pdf (P2) [score: 0.647]",
+        "Employee Handbook.pdf (P2) [score: 0.637]",
+        "Leave Policy.pdf (P3) [score: 0.632]",
+        "Code of Conduct.pdf (P3) [score: 0.632]",
+        "Employee Handbook.pdf (P3) [score: 0.631]"
+      ]
+    },
+    {
+      "id": 5,
+      "query": "What are the requirements for the remote work internet connection speed?",
+      "expected": "Remote Work.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.6891,
+      "retrieved_ranks": [
+        "Remote Work.pdf (P2) [score: 0.689]",
+        "Remote Work.pdf (P1) [score: 0.684]",
+        "Remote Work.pdf (P3) [score: 0.670]",
+        "Remote Work.pdf (P1) [score: 0.636]",
+        "Information Security Policy.pdf (P2) [score: 0.617]"
+      ]
+    },
+    {
+      "id": 6,
+      "query": "How many consecutive days of sick leave can an employee take before needing a medical certificate?",
+      "expected": "Leave Policy.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.6957,
+      "retrieved_ranks": [
+        "Leave Policy.pdf (P2) [score: 0.696]",
+        "Employee Handbook.pdf (P2) [score: 0.649]",
+        "Leave Policy.pdf (P2) [score: 0.645]",
+        "Leave Policy.pdf (P1) [score: 0.642]",
+        "Leave Policy.pdf (P3) [score: 0.641]"
+      ]
+    },
+    {
+      "id": 7,
+      "query": "What is the maximum number of annual leave days that can be carried forward to the next calendar year?",
+      "expected": "Leave Policy.pdf (P1)",
+      "rank_found": 1,
+      "score": 0.7415,
+      "retrieved_ranks": [
+        "Leave Policy.pdf (P1) [score: 0.742]",
+        "Leave Policy.pdf (P2) [score: 0.650]",
+        "Leave Policy.pdf (P1) [score: 0.638]",
+        "Leave Policy.pdf (P2) [score: 0.637]",
+        "Leave Policy.pdf (P3) [score: 0.625]"
+      ]
+    },
+    {
+      "id": 8,
+      "query": "Which systems require mandatory Multi-Factor Authentication (MFA)?",
+      "expected": "Information Security Policy.pdf (P2)",
+      "rank_found": 2,
+      "score": 0.7102,
+      "retrieved_ranks": [
+        "Information Security Policy.pdf (P1) [score: 0.717]",
+        "Information Security Policy.pdf (P2) [score: 0.710]",
+        "Information Security Policy.pdf (P2) [score: 0.626]",
+        "Remote Work.pdf (P1) [score: 0.611]",
+        "Employee Handbook.pdf (P4) [score: 0.609]"
+      ]
+    },
+    {
+      "id": 9,
+      "query": "What are the allowed dress code items for Fridays?",
+      "expected": "Employee Handbook.pdf (P3)",
+      "rank_found": 1,
+      "score": 0.6854,
+      "retrieved_ranks": [
+        "Employee Handbook.pdf (P3) [score: 0.685]",
+        "Employee Handbook.pdf (P2) [score: 0.641]",
+        "Remote Work.pdf (P1) [score: 0.628]",
+        "Code of Conduct.pdf (P1) [score: 0.628]",
+        "Code of Conduct.pdf (P2) [score: 0.623]"
+      ]
+    },
+    {
+      "id": 10,
+      "query": "Under what conditions must outside employment be disclosed?",
+      "expected": "Code of Conduct.pdf (P2)",
+      "rank_found": 1,
+      "score": 0.709,
+      "retrieved_ranks": [
+        "Code of Conduct.pdf (P2) [score: 0.709]",
+        "Code of Conduct.pdf (P2) [score: 0.649]",
+        "Employee Handbook.pdf (P4) [score: 0.634]",
+        "Employee Handbook.pdf (P2) [score: 0.632]",
+        "Code of Conduct.pdf (P3) [score: 0.629]"
+      ]
+    }
+  ]
+}
