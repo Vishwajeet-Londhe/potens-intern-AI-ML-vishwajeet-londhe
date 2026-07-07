@@ -1,15 +1,16 @@
-pip install fastapi
-pip install uvicorn
-pip install streamlit
-pip install langchain
-pip install langchain-community
-pip install langchain-chroma
-pip install chromadb
-pip install sentence-transformers
-pip install pymupdf
-pip install google-generativeai
-pip install python-dotenv
-pip install pydantic
-pip install pytest
-pip install python-multipart
-pip install loguru
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+langchain-chroma
+chromadb
+sentence-transformers
+pymupdf
+google-generativeai
+python-dotenv
+pydantic
+pytest
+python-multipart
+loguru
+langdetect
