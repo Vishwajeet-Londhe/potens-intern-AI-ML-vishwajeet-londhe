@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "query": "What are the standard in-office working hours?",
+    "expected_document": "Employee Handbook.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Standard in-office working hours are 9:30 AM to 6:30 PM, Monday to Friday, with a lunch break from 1:00 PM to 2:00 PM."
+  },
+  {
+    "id": 2,
+    "query": "How many characters must a password contain according to the security policy?",
+    "expected_document": "Information Security Policy.pdf",
+    "expected_page": 1,
+    "ground_truth_answer": "Passwords must be a minimum of 12 characters in length, containing uppercase letters, lowercase letters, numbers, and special characters."
+  },
+  {
+    "id": 3,
+    "query": "How many days of casual leave do employees get in a year?",
+    "expected_document": "Leave Policy.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Employees receive 8 days of casual leave annually, which should be applied for at least one working day in advance."
+  },
+  {
+    "id": 4,
+    "query": "What happens if an employee arrives late to work more than 3 times in a month?",
+    "expected_document": "Employee Handbook.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Three late arrivals (exceeding 15 minutes) within one month may result in an official warning."
+  },
+  {
+    "id": 5,
+    "query": "What are the requirements for the remote work internet connection speed?",
+    "expected_document": "Remote Work.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Remote employees must maintain a reliable broadband connection with a minimum 50 Mbps download speed."
+  },
+  {
+    "id": 6,
+    "query": "How many consecutive days of sick leave can an employee take before needing a medical certificate?",
+    "expected_document": "Leave Policy.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "A medical certificate is required if sick leave exceeds three consecutive working days."
+  },
+  {
+    "id": 7,
+    "query": "What is the maximum number of annual leave days that can be carried forward to the next calendar year?",
+    "expected_document": "Leave Policy.pdf",
+    "expected_page": 1,
+    "ground_truth_answer": "Unused annual leave can be carried forward to the next calendar year up to a maximum of 10 days."
+  },
+  {
+    "id": 8,
+    "query": "Which systems require mandatory Multi-Factor Authentication (MFA)?",
+    "expected_document": "Information Security Policy.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Mandatory MFA is required for Company Email, VPN, Cloud Services, HR Management Portal, and Source Code Repository."
+  },
+  {
+    "id": 9,
+    "query": "What are the allowed dress code items for Fridays?",
+    "expected_document": "Employee Handbook.pdf",
+    "expected_page": 3,
+    "ground_truth_answer": "Employees are permitted to wear clean jeans on Fridays, though otherwise expected to maintain business casual appearance."
+  },
+  {
+    "id": 10,
+    "query": "Under what conditions must outside employment be disclosed?",
+    "expected_document": "Code of Conduct.pdf",
+    "expected_page": 2,
+    "ground_truth_answer": "Outside employment or financial interests that conflict with company business must be disclosed and require prior approval."
+  }
+]

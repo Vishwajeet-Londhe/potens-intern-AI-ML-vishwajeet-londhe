@@ -1,0 +1,665 @@
+=== Code of Conduct.pdf ===
+Page 1
+Document 4: Code of Conduct 
+Version: 1.0 
+Company: Potens IT Services & Consultancy Pvt. Ltd. 
+EƯective Date: January 2026 
+
+Code of Conduct 
+1. Purpose 
+This Code of Conduct establishes the ethical principles and workplace standards expected 
+from every employee. It promotes professionalism, integrity, respect, and accountability 
+throughout the organization. 
+
+2. Core Values 
+Employees are expected to demonstrate: 
+ 
+Integrity 
+ 
+Respect 
+ 
+Teamwork 
+ 
+Innovation 
+ 
+Accountability 
+ 
+Customer Focus 
+
+3. Professional Behaviour 
+Employees must: 
+ 
+Maintain professional communication. 
+ 
+Respect colleagues and customers. 
+ 
+Follow company policies. 
+ 
+Complete assigned responsibilities on time. 
+ 
+Maintain honesty in all business activities.
+---
+Page 1
+4. Workplace Respect 
+The company promotes an inclusive workplace where every employee is treated fairly 
+regardless of: 
+ 
+Gender
+---
+Page 2
+ 
+Religion 
+ 
+Nationality 
+ 
+Disability 
+ 
+Age 
+ 
+Cultural background 
+Discrimination of any kind is strictly prohibited. 
+
+5. Anti-Harassment Policy 
+The company maintains a zero-tolerance policy toward: 
+ 
+Harassment 
+ 
+Bullying 
+ 
+Workplace violence 
+ 
+Verbal abuse 
+Employees are encouraged to report any inappropriate behaviour immediately. 
+
+6. Conﬁdentiality 
+Employees must protect conﬁdential company information including: 
+ 
+Customer information 
+ 
+Financial records 
+ 
+Source code 
+ 
+Business strategies 
+ 
+Internal documents 
+Conﬁdential information must never be shared without authorization. 
+
+7. Conﬂict of Interest 
+Employees must disclose situations where personal interests could inﬂuence professional 
+decisions.
+---
+Page 2
+Outside employment or ﬁnancial interests that conﬂict with company business require prior 
+approval. 
+
+8. Social Media Guidelines 
+Employees should:
+---
+Page 3
+ 
+Avoid posting conﬁdential information online. 
+ 
+Represent the company professionally. 
+ 
+Respect customers and colleagues on public platforms. 
+ 
+Clearly distinguish personal opinions from company statements. 
+
+9. Reporting Violations 
+Employees may report unethical behaviour conﬁdentially to Human Resources or through the 
+Ethics Committee. 
+Reports will be investigated fairly without retaliation. 
+
+10. Disciplinary Action 
+Violations of this Code of Conduct may result in: 
+ 
+Verbal Warning 
+ 
+Written Warning 
+ 
+Suspension 
+ 
+Termination of Employment 
+
+Document Information 
+Document Name: Code of Conduct 
+Version: 1.0 
+Department: Human Resources 
+EƯective Date: January 2026 
+Review Date: January 2027
+---
+
+=== Employee Handbook.pdf ===
+Page 1
+Employee Handbook 
+Version: 1.0 
+Company: Potens IT Services & Consultancy Pvt. Ltd. 
+EƯective Date: January 2026 
+
+Employee Handbook 
+1. Welcome 
+Welcome to Potens IT Services & Consultancy Pvt. Ltd. 
+This Employee Handbook introduces our company's policies, values, expectations, and 
+workplace standards. Every employee is expected to read, understand, and follow these 
+guidelines to maintain a productive, respectful, and secure work environment. 
+Our mission is to deliver innovative software solutions while maintaining the highest standards 
+of professionalism, collaboration, and integrity. 
+
+2. Company Overview 
+Potens IT Services & Consultancy Pvt. Ltd. is a technology company specializing in Artiﬁcial
+---
+Page 1
+Intelligence, Cloud Computing, Full Stack Development, Data Engineering, and Enterprise 
+Software Solutions. 
+We believe in: 
+ 
+Innovation 
+ 
+Continuous Learning 
+ 
+Customer Satisfaction 
+ 
+Teamwork 
+ 
+Accountability 
+ 
+Ethical Conduct 
+Every employee contributes toward building reliable and secure software products for our 
+clients. 
+
+3. Employment Categories 
+Employees are classiﬁed into the following categories: 
+ 
+Full-Time Employees 
+ 
+Part-Time Employees 
+ 
+Contract Employees
+---
+Page 2
+ 
+Interns 
+ 
+Consultants 
+Employment terms may diƯer depending on the employment agreement. 
+
+4. Working Hours 
+The company's standard working schedule is: 
+ 
+Monday to Friday 
+ 
+Working Hours: 9:30 AM to 6:30 PM 
+ 
+Lunch Break: 1:00 PM – 2:00 PM 
+ 
+Weekly OƯ: Saturday and Sunday 
+Employees are expected to remain available during core working hours. 
+Flexible work schedules may be approved by department managers based on business 
+requirements. 
+
+5. Attendance Policy 
+Employees must maintain regular attendance. 
+Guidelines include: 
+ 
+Employees should check in using the oƯicial attendance system. 
+ 
+Late arrival exceeding 15 minutes will be recorded. 
+ 
+Three late arrivals within one month may result in a warning. 
+ 
+Unapproved absence may lead to disciplinary action.
+---
+Page 2
+Employees must notify their reporting manager before the start of the working day whenever 
+possible. 
+
+6. Public Holidays 
+The company observes national and company-declared holidays. 
+Typical holidays include: 
+ 
+Republic Day 
+ 
+Holi 
+ 
+Independence Day 
+ 
+Gandhi Jayanti 
+ 
+Diwali
+---
+Page 3
+ 
+Christmas 
+A holiday calendar is published every year by Human Resources. 
+
+7. Dress Code 
+Employees should maintain a professional appearance. 
+Business Casual is recommended. 
+Examples include: 
+Acceptable 
+ 
+Formal shirts 
+ 
+Polo shirts 
+ 
+Trousers 
+ 
+Clean jeans (Friday only) 
+ 
+Closed footwear 
+Not Acceptable 
+ 
+OƯensive graphics 
+ 
+Torn clothing 
+ 
+Slippers 
+ 
+Beachwear 
+Employees representing the company during client meetings should wear formal business 
+attire. 
+
+8. Workplace Conduct 
+Employees are expected to: 
+ 
+Treat colleagues respectfully. 
+ 
+Maintain professionalism. 
+ 
+Protect conﬁdential information. 
+ 
+Follow company policies. 
+ 
+Report unethical behaviour. 
+Harassment, discrimination, bullying, and violence are strictly prohibited. 
+
+9. IT Resources
+---
+Page 4
+Company laptops, email accounts, and software licenses are intended solely for business 
+purposes. 
+Employees must: 
+ 
+Keep passwords conﬁdential. 
+ 
+Lock systems when away from their desks. 
+ 
+Report security incidents immediately. 
+
+10. Health & Safety 
+Employees should: 
+ 
+Follow workplace safety procedures. 
+ 
+Report hazards immediately. 
+ 
+Participate in mandatory safety training. 
+ 
+Maintain a clean workspace. 
+
+11. Policy Updates 
+The company reserves the right to modify policies whenever required. 
+Employees will be informed of signiﬁcant updates through oƯicial communication channels. 
+
+Document Information 
+Document Name: Employee Handbook 
+Version: 1.0 
+Department: Human Resources 
+EƯective Date: January 2026 
+Review Date: January 2027
+---
+
+=== Information Security Policy.pdf ===
+Page 1
+Document 3: Information Security Policy 
+Version: 1.0 
+Company: Potens IT Services & Consultancy Pvt. Ltd. 
+EƯective Date: January 2026 
+
+Information Security Policy 
+1. Purpose 
+The purpose of this Information Security Policy is to establish guidelines for protecting the 
+conﬁdentiality, integrity, and availability of the company's information assets. Every employee is 
+responsible for safeguarding company data against unauthorized access, misuse, disclosure, or 
+loss. 
+
+2. Scope 
+This policy applies to: 
+ 
+Full-Time Employees 
+ 
+Part-Time Employees 
+ 
+Interns 
+ 
+Contractors 
+ 
+Consultants 
+ 
+Third-party vendors with authorized access 
+All employees are expected to comply with this policy regardless of their work location.
+---
+Page 1
+3. Password Policy 
+Employees must create strong passwords that meet the following requirements: 
+ 
+Minimum 12 characters 
+ 
+Combination of uppercase letters, lowercase letters, numbers, and special characters 
+ 
+Passwords must not contain personal information 
+ 
+Passwords must be changed every 90 days 
+ 
+Passwords must never be shared with anyone 
+
+4. Multi-Factor Authentication 
+Multi-Factor Authentication (MFA) is mandatory for all business-critical systems including:
+---
+Page 2
+ 
+Company Email 
+ 
+VPN 
+ 
+Cloud Services 
+ 
+HR Management Portal 
+ 
+Source Code Repository 
+Employees must never disable MFA without approval from the IT Security Team. 
+
+5. Company Devices 
+Employees using company-issued devices must: 
+ 
+Install only approved software. 
+ 
+Keep operating systems updated. 
+ 
+Enable device encryption. 
+ 
+Lock their computer when away from their workstation. 
+ 
+Report lost or stolen devices immediately. 
+
+6. Email Security 
+Employees should: 
+ 
+Verify sender identity before opening attachments. 
+ 
+Report phishing emails immediately. 
+ 
+Never share conﬁdential information through personal email accounts. 
+ 
+Avoid downloading ﬁles from unknown sources.
+---
+Page 2
+7. Data Classiﬁcation 
+Company information is classiﬁed into: 
+ 
+Public 
+ 
+Internal 
+ 
+Conﬁdential 
+ 
+Restricted 
+Restricted information may only be accessed by authorized personnel. 
+
+8. Remote Access
+---
+Page 3
+Employees working remotely must: 
+ 
+Connect using the company-approved VPN. 
+ 
+Avoid unsecured public Wi-Fi. 
+ 
+Store company information only on approved devices. 
+ 
+Keep antivirus software updated. 
+
+9. Security Incident Reporting 
+Any suspected security incident including malware infection, unauthorized access, or data 
+leakage must be reported to the IT Security Team within one hour. 
+
+10. Policy Violations 
+Failure to comply with this policy may result in disciplinary action including suspension of 
+system access, formal warnings, or termination of employment. 
+
+Document Information 
+Document Name: Information Security Policy 
+Version: 1.0 
+Department: Information Security 
+EƯective Date: January 2026 
+Review Date: January 2027
+---
+
+=== Leave Policy.pdf ===
+Page 1
+Leave Policy 
+Version: 1.0 
+Company: Potens IT Services & Consultancy Pvt. Ltd. 
+EƯective Date: January 2026 
+
+Leave Policy 
+1. Purpose 
+This Leave Policy deﬁnes the various types of leave available to employees and outlines the 
+procedures for requesting, approving, and recording leave. 
+The objective is to support employee well-being while ensuring smooth business operations. 
+
+2. Eligibility 
+All full-time employees are eligible for leave beneﬁts after successfully completing their 
+probation period. 
+Interns and contract employees are governed by the terms mentioned in their appointment 
+letter. 
+
+3. Types of Leave 
+The company provides the following leave categories: 
+ 
+Annual Leave 
+ 
+Casual Leave 
+ 
+Sick Leave 
+ 
+Maternity Leave 
+ 
+Paternity Leave 
+ 
+Bereavement Leave 
+
+---
+Page 1
+Unpaid Leave 
+
+4. Annual Leave 
+Employees are entitled to 20 days of paid annual leave every calendar year. 
+Unused annual leave may be carried forward to the next year up to a maximum of 10 days. 
+Any remaining unused leave beyond the carry-forward limit will lapse at the end of the year 
+unless otherwise approved by Human Resources.
+---
+Page 2
+5. Casual Leave 
+Employees receive 8 casual leave days annually. 
+Casual leave should normally be applied for at least one working day in advance. 
+
+6. Sick Leave 
+Employees receive 12 paid sick leave days per year. 
+If sick leave exceeds three consecutive working days, a medical certiﬁcate issued by a 
+registered medical practitioner must be submitted. 
+
+7. Maternity Leave 
+Eligible employees are entitled to 26 weeks of paid maternity leave in accordance with 
+applicable laws. 
+Employees should notify Human Resources at least eight weeks before the expected leave 
+date whenever possible. 
+
+8. Paternity Leave 
+Eligible employees receive 10 working days of paid paternity leave. 
+The leave must normally be taken within six months of the child's birth or adoption.
+---
+Page 2
+9. Unpaid Leave 
+Employees who have exhausted all paid leave balances may request unpaid leave. 
+Approval is subject to business requirements and management discretion. 
+
+10. Leave Application Process 
+Employees must submit leave requests through the oƯicial HR management system. 
+Each request should include: 
+ 
+Leave type 
+ 
+Start date 
+ 
+End date 
+ 
+Reason for leave 
+The reporting manager reviews the request before ﬁnal approval.
+---
+Page 3
+11. Emergency Leave 
+In emergencies, employees should notify their reporting manager as soon as reasonably 
+possible. 
+Formal documentation should be completed once the employee returns to work. 
+
+12. Leave Cancellation 
+Approved leave may be cancelled or modiﬁed through the HR system before the leave start 
+date, subject to manager approval. 
+
+13. Misuse of Leave 
+Providing false information or repeatedly misusing leave beneﬁts may result in disciplinary 
+action under the company's Code of Conduct. 
+
+Document Information 
+Document Name: Leave Policy 
+Version: 1.0 
+Department: Human Resources 
+EƯective Date: January 2026 
+Review Date: January 2027
+---
+
+=== Remote Work.pdf ===
+Page 1
+Document 5: Remote Work Policy 
+Version: 1.0 
+Company: Potens IT Services & Consultancy Pvt. Ltd. 
+EƯective Date: January 2026 
+
+Remote Work Policy 
+1. Purpose 
+This policy establishes guidelines for employees working remotely while ensuring productivity, 
+communication, and information security. 
+
+2. Eligibility 
+Remote work eligibility depends on: 
+ 
+Job responsibilities 
+ 
+Performance history 
+ 
+Manager approval 
+ 
+Business requirements 
+Not all roles are eligible for remote work. 
+
+3. Working Hours 
+Remote employees are expected to work: 
+ 
+Monday to Friday 
+ 
+10:00 AM – 7:00 PM 
+ 
+One-hour lunch break 
+ 
+Attendance through the HR portal 
+Employees must remain available during core business hours.
+---
+Page 1
+4. Communication 
+Employees working remotely must regularly use: 
+ 
+Microsoft Teams 
+ 
+Company Email 
+ 
+Project Management Software
+---
+Page 2
+Managers may schedule virtual meetings during working hours. 
+
+5. Equipment 
+The company may provide: 
+ 
+Laptop 
+ 
+Monitor 
+ 
+Keyboard 
+ 
+Mouse 
+ 
+Headset 
+Employees are responsible for maintaining company-issued equipment. 
+
+6. Internet Requirements 
+Employees must maintain: 
+ 
+Reliable broadband connection 
+ 
+Minimum 50 Mbps download speed 
+ 
+Backup internet connection whenever possible 
+
+7. Information Security 
+Remote employees must: 
+ 
+Use company VPN. 
+ 
+Keep software updated. 
+ 
+Never store company data on personal devices. 
+ 
+Report security incidents immediately. 
+
+8. OƯice Visits 
+Employees may be required to visit the oƯice for: 
+ 
+Team meetings 
+ 
+Client meetings 
+ 
+Training sessions 
+ 
+Performance reviews 
+ 
+Project planning
+---
+Page 3
+Advance notice will normally be provided. 
+
+9. Performance Expectations 
+Remote employees are expected to: 
+ 
+Meet project deadlines. 
+ 
+Maintain communication with their team. 
+ 
+Attend scheduled meetings. 
+ 
+Record work updates regularly. 
+Performance standards remain the same as oƯice-based employees. 
+
+10. Policy Review 
+This policy may be updated periodically to reﬂect business needs and technological changes. 
+Employees will be informed of any signiﬁcant revisions. 
+
+Document Information 
+Document Name: Remote Work Policy 
+Version: 1.0 
+Department: Human Resources 
+EƯective Date: January 2026 
+Review Date: January 2027
+---
+
